@@ -36,7 +36,7 @@ für labyrinth abstand räder nach vorne kleiner
 
 
 ## To-Do Liste
-- [ ] Design und CAD
+- [ ] Design und CAD: CHIP hinzufügen
 - [ ] 3D-Drucken
 - [ ] Assemblen
 - [ ] Verkabeln
